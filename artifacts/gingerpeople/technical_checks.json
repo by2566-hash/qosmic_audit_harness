@@ -1,0 +1,87 @@
+[
+  {
+    "check": "SSL Certificate",
+    "status": "Pass",
+    "detail": "HTTPS inspected at https://gingerpeople.com/."
+  },
+  {
+    "check": "HTTPS Redirect",
+    "status": "Warn",
+    "detail": "HTTP probe returned 403."
+  },
+  {
+    "check": "Robots.txt",
+    "status": "Pass",
+    "detail": "robots.txt loaded with HTTP 200."
+  },
+  {
+    "check": "Sitemap",
+    "status": "Warn",
+    "detail": "sitemap.xml was not confirmed; HTTP 403."
+  },
+  {
+    "check": "Agent Permissions Manifest",
+    "status": "Warn",
+    "detail": "No agent permission manifest confirmed for https://gingerpeople.com/; /agent-permissions.json HTTP 403; /agent.json HTTP 403."
+  },
+  {
+    "check": "Crawl Safety Policy",
+    "status": "Pass",
+    "detail": "Guest-only public-page crawl; no checkout submission, form submission, account login, personal data entry, or anti-bot circumvention."
+  },
+  {
+    "check": "Critical Pages Loading",
+    "status": "Pass",
+    "detail": "6 representative surfaces loaded; 4 blocked or challenged."
+  },
+  {
+    "check": "Meta Tags & Social Previews",
+    "status": "Pass",
+    "detail": "Homepage title and meta description captured: The Ginger People - Ginger and Turmeric Food and Beverages."
+  },
+  {
+    "check": "Structured Data",
+    "status": "Pass",
+    "detail": "1 JSON-LD blocks found on homepage capture."
+  },
+  {
+    "check": "Favicon",
+    "status": "Pass",
+    "detail": "Favicon link detected in captured DOM."
+  },
+  {
+    "check": "Mobile-Friendly",
+    "status": "Pass",
+    "detail": "Mobile viewport capture status 200."
+  },
+  {
+    "check": "Page Speed Mobile",
+    "status": "Warn",
+    "detail": "No Lighthouse mobile speed run in this timeboxed harness."
+  },
+  {
+    "check": "Page Speed Desktop",
+    "status": "Warn",
+    "detail": "No Lighthouse desktop speed run in this timeboxed harness."
+  },
+  {
+    "check": "Broken Links Sample",
+    "status": "Warn",
+    "detail": "4 broken/unreachable links found in 4 sampled homepage internal links."
+  },
+  {
+    "check": "Image Optimization Signals",
+    "status": "Warn",
+    "detail": "23 images detected; 20 missing alt; 19 lazy-loaded."
+  },
+  {
+    "check": "Cookie/Privacy",
+    "status": "Pass",
+    "detail": "Privacy/cookie-like link found: https://gingerpeople.com/privacy-policy/"
+  },
+  {
+    "check": "Checkout/Cart Reachable",
+    "status": "Warn",
+    "detail": "/cart capture returned HTTP 403 and looked blocked/challenged."
+  }
+]

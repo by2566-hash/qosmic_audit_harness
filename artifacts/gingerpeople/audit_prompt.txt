@@ -1,0 +1,373 @@
+You are the Qosmic runtime audit agent for Shopify/eCommerce storefront CRO.
+
+Input store: https://gingerpeople.com/
+Artifact root: artifacts/gingerpeople
+
+Mission:
+Write one Markdown audit report at the quality bar of target_report.md. Use ONLY the captured artifacts, surface insights, technical checks, and inspected URLs below. Do not invent facts, screenshot paths, speed scores, checkout behavior, reviews, prices, or competitor claims.
+
+Required output sections exactly:
+1. ## Executive summary — 2-3 paragraphs of prose.
+2. ## Proposed experiments — exactly 10 experiments. Each experiment must be formatted as:
+   ### exp-<12 lowercase hex chars> — <title>
+   **Pillar:** Conversion / AOV / Retention / Acquisition / Performance
+   **Affected surface:** <surface>
+   **URL:** <affected URL>
+   **Evidence:** <screenshot path or URL>
+   **Hypothesis:** <evidence-grounded hypothesis>
+   **Primary change:** <control-to-variant change>
+   **Primary KPI:** <metric>
+   **Decision rule:** <ship/kill rule with guardrail>
+   **Expected lift:** <range>
+   **Confidence:** <percentage>
+3. ## Competitor analysis — Markdown table comparing 3-4 competitors on positioning, what they make easier, and patterns to adapt.
+4. ## Technical checks — Markdown table of roughly 15 checks with Pass/Warn/Fail and one-line details. Use the provided technical_checks.json evidence; mark unmeasured checks as Warn.
+
+Coverage constraints:
+- The 10 experiments must cover all five pillars: Conversion, AOV, Retention, Acquisition, Performance.
+- Every experiment must cite a captured screenshot path or inspected URL.
+- Prefer specific, shippable changes over generic advice.
+- Treat structured surface insights as System 1 evidence; use LLM reasoning only for CRO interpretation and experiment design.
+- Do not copy Ginger People-specific assumptions to other stores.
+
+No prior eval failures recorded yet.
+
+Captured artifacts:
+### Artifact 1: homepage / desktop
+URL: https://gingerpeople.com/
+Final URL: https://gingerpeople.com/
+Status: 200
+Screenshot: artifacts/gingerpeople/screenshots/desktop-gingerpeople-com.png
+Text: artifacts/gingerpeople/pages/desktop-gingerpeople-com.txt
+Title: The Ginger People - Ginger and Turmeric Food and Beverages
+Meta: Fresh ginger and turmeric products that are non-GMO, vegan, and gluten free. Try GIN GINS®, Ginger Rescue®, Juices & Sushi Ginger today.
+Visible text summary: CHOOSE YOUR LOCATION: NORTH AMERICA EUROPE ASIA PACIFIC PRODUCTS BULK INGREDIENTS RECIPES ABOUT BLOG WHERE TO BUY WORLD’S #1 SELLING GINGER CANDY Close to Freshness, Close to Heart Real Ginger. Real Benefits. Real Delicious. SHOP NOW Discover What Fans Love About The Ginger People At The Ginger People, we’re more than just a brand—we’re a community of people who believe in the power of ginger and turmeric to improve your health and wellbeing. Life Saver I’m pregnant and these have been a life saver my whole pregnancy. Im 34 weeks now and they have settled myShow more ~ TTBS SHOP ORIGINAL GIN GINS Life Changing Remedy I have Non-Postional Vertigo due to a head injury. My Vertigo is permanent due to parental neglect. GIN GINS are an amazinglyShow more ~ Jane Brown SHOP GINGER SPICE DROPS Saved My Life These are fabulous. I have a delicate tummy and some days are tough. These tablets are my go-to. I thought I ranShow more ~ Sallie SHOP GINGER RESCUE TABLETS Thank You for Changing My Life! For over 6 years I have suffered from numerous conditions and have not found relief despite various treatments and medications and dietary changesShow more ~ G.C. SHOP FIJI GINGER JUICE Natural Remedy for Upset Stomach As a mother of seven and grandmother of seven, I’ve dealt with plenty of motion sickness, morning sickness and digestive discomfortShow more ~ Susan SHOP HARD GINGER LOZENGES Changed my life! I was recently diagnosed with Trigeminal Neuralgia a few days before my 33rd birthday. Aside from my prescription meds, I struggled to findShow more ~ Natalie SHOP TURMERIC GINGERADE Your products have been a godsend! I am writing to thank you for your amazing products. I broke my ankle 7 weeks ago. Somehow, a few weeks after surgeryShow more ~ Lorraine SHOP FIJI TURMERIC JUICE Amazing Stuff! I have chronic pancreatitis. Since I knew ginger and turmeric were great natural anti-inflammatory substances, I started trying your Ginger and TurmericShow more ~ Stephen SHOP TURMERIC GINGERADE Grateful! I am so grateful for these tablets. I use them along with my pressure point bands (on my wrists) when traveling via planeShow more ~ Shivonne SHOP GINGER RESCUE TABLETS Best period nausea treatment I suffer with severe nausea from period cramps. Every month I take one or two of these candies and they do more forShow more ~ Emma SHOP ORIGINAL GIN GINS Life Saver I’m pregnant and these have been a life saver my whole pregnancy. Im 34 weeks now and they have settled myShow more ~ TTBS SHOP ORIGINAL GIN GINS Life Changing Remedy I have Non-Postional Vertigo due to a head injury. My V
+
+### Artifact 2: cart / desktop
+URL: https://gingerpeople.com/cart
+Final URL: https://gingerpeople.com/cart
+Status: 403 (blocked/challenged)
+Screenshot: artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-cart.png
+Text: artifacts/gingerpeople/pages/desktop-gingerpeople-com-cart.txt
+Title: Attention Required! | Cloudflare
+Meta: n/a
+Visible text summary: Sorry, you have been blocked You are unable to access gingerpeople.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a07db34138a152d6 • Your IP: Click to reveal • Performance & security by Cloudflare
+
+### Artifact 3: product / desktop
+URL: https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/
+Final URL: https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/
+Status: 403 (blocked/challenged)
+Screenshot: artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.png
+Text: artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.txt
+Title: Attention Required! | Cloudflare
+Meta: n/a
+Visible text summary: Sorry, you have been blocked You are unable to access gingerpeople.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a07db3fe78ea430c • Your IP: Click to reveal • Performance & security by Cloudflare
+
+### Artifact 4: product / desktop
+URL: https://gingerpeople.com/products/gin-gins-original-ginger-chews/
+Final URL: https://gingerpeople.com/products/gin-gins-original-ginger-chews/
+Status: 403 (blocked/challenged)
+Screenshot: artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.png
+Text: artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.txt
+Title: Attention Required! | Cloudflare
+Meta: n/a
+Visible text summary: Sorry, you have been blocked You are unable to access gingerpeople.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a07db4bbccc520d2 • Your IP: Click to reveal • Performance & security by Cloudflare
+
+### Artifact 5: content / desktop
+URL: https://gingerpeople.com/faqs/
+Final URL: https://gingerpeople.com/faqs/
+Status: 403 (blocked/challenged)
+Screenshot: artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-faqs.png
+Text: artifacts/gingerpeople/pages/desktop-gingerpeople-com-faqs.txt
+Title: Attention Required! | Cloudflare
+Meta: n/a
+Visible text summary: Sorry, you have been blocked You are unable to access gingerpeople.com Why have I been blocked? This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block including submitting a certain word or phrase, a SQL command or malformed data. What can I do to resolve this? You can email the site owner to let them know you were blocked. Please include what you were doing when this page came up and the Cloudflare Ray ID found at the bottom of this page. Cloudflare Ray ID: a07db578fc52f48d • Your IP: Click to reveal • Performance & security by Cloudflare
+
+### Artifact 6: homepage / mobile
+URL: https://gingerpeople.com/
+Final URL: https://gingerpeople.com/
+Status: 200
+Screenshot: artifacts/gingerpeople/screenshots/mobile-gingerpeople-com.png
+Text: artifacts/gingerpeople/pages/mobile-gingerpeople-com.txt
+Title: The Ginger People - Ginger and Turmeric Food and Beverages
+Meta: Fresh ginger and turmeric products that are non-GMO, vegan, and gluten free. Try GIN GINS®, Ginger Rescue®, Juices & Sushi Ginger today.
+Visible text summary: CHOOSE YOUR LOCATION: NORTH AMERICA EUROPE AUSTRALIA WORLD'S #1 SELLING GINGER CANDY Close to Freshness, Close to Heart Real Ginger. Real Benefits. Real Delicious. SHOP NOW Discover What Fans Love About The Ginger People At The Ginger People, we’re more than just a brand—we’re a community of people who believe in the power of ginger and turmeric to improve your health and wellbeing. Saved My Life These are fabulous. I have a delicate tummy and some days are tough. These tablets are my go-to. I thought I ranShow more ~ Sallie SHOP GINGER RESCUE TABLETS Thank You for Changing My Life! For over 6 years I have suffered from numerous conditions and have not found relief despite various treatments and medications and dietary changesShow more ~ G.C. SHOP FIJI GINGER JUICE Natural Remedy for Upset Stomach As a mother of seven and grandmother of seven, I’ve dealt with plenty of motion sickness, morning sickness and digestive discomfortShow more ~ Susan SHOP HARD GINGER LOZENGES Changed my life! I was recently diagnosed with Trigeminal Neuralgia a few days before my 33rd birthday. Aside from my prescription meds, I struggled to findShow more ~ Natalie SHOP TURMERIC GINGERADE Your products have been a godsend! I am writing to thank you for your amazing products. I broke my ankle 7 weeks ago. Somehow, a few weeks after surgeryShow more ~ Lorraine SHOP FIJI TURMERIC JUICE Amazing Stuff! I have chronic pancreatitis. Since I knew ginger and turmeric were great natural anti-inflammatory substances, I started trying your Ginger and TurmericShow more ~ Stephen SHOP TURMERIC GINGERADE Grateful! I am so grateful for these tablets. I use them along with my pressure point bands (on my wrists) when traveling via planeShow more ~ Shivonne SHOP GINGER RESCUE TABLETS Best period nausea treatment I suffer with severe nausea from period cramps. Every month I take one or two of these candies and they do more forShow more ~ Emma SHOP ORIGINAL GIN GINS Life Saver I’m pregnant and these have been a life saver my whole pregnancy. Im 34 weeks now and they have settled myShow more ~ TTBS SHOP ORIGINAL GIN GINS Life Changing Remedy I have Non-Postional Vertigo due to a head injury. My Vertigo is permanent due to parental neglect. GIN GINS are an amazinglyShow more ~ Jane Brown SHOP GINGER SPICE DROPS Saved My Life These are fabulous. I have a delicate tummy and some days are tough. These tablets are my go-to. I thought I ranShow more ~ Sallie SHOP GINGER RESCUE TABLETS Thank You for Changing My Life! For over 6 years I have suffered from numerous conditions and have not found relief despit
+
+
+Structured Shopify surface insights:
+{
+  "summary": {
+    "pagesCaptured": 6,
+    "productPages": 2,
+    "blockedPages": 4,
+    "cartReachable": false,
+    "trustSignals": {
+      "freeShipping": false,
+      "emailCapture": true,
+      "bundleSignal": true,
+      "reviewSignal": false,
+      "subscriptionSignal": false
+    },
+    "navigation": {
+      "hasFaq": true,
+      "hasWhereToBuy": true,
+      "hasBlog": false,
+      "hasPrivacy": true,
+      "productLinks": 14,
+      "collectionLinks": 0
+    }
+  },
+  "pages": [
+    {
+      "url": "https://gingerpeople.com/",
+      "finalUrl": "https://gingerpeople.com/",
+      "surface": "homepage",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": true,
+        "hasBlog": false,
+        "hasPrivacy": true,
+        "collectionLinkCount": 0,
+        "productLinkCount": 7
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": true
+      },
+      "imageStats": {
+        "total": 23,
+        "missingAlt": 20,
+        "lazy": 19
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/cart",
+      "finalUrl": "https://gingerpeople.com/cart",
+      "surface": "cart",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-cart.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-cart.txt"
+      },
+      "product": null,
+      "cart": {
+        "reachable": false,
+        "checkoutSignal": false,
+        "emptyCartSignal": false
+      },
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/",
+      "finalUrl": "https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.txt"
+      },
+      "product": {
+        "title": "Attention Required! | Cloudflare",
+        "hasPrice": false,
+        "hasAddToCart": false,
+        "soldOut": false,
+        "reviewSignal": false,
+        "subscriptionSignal": false,
+        "bundleSignal": false
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/products/gin-gins-original-ginger-chews/",
+      "finalUrl": "https://gingerpeople.com/products/gin-gins-original-ginger-chews/",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.txt"
+      },
+      "product": {
+        "title": "Attention Required! | Cloudflare",
+        "hasPrice": false,
+        "hasAddToCart": false,
+        "soldOut": false,
+        "reviewSignal": false,
+        "subscriptionSignal": false,
+        "bundleSignal": false
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/faqs/",
+      "finalUrl": "https://gingerpeople.com/faqs/",
+      "surface": "content",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-faqs.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-faqs.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/",
+      "finalUrl": "https://gingerpeople.com/",
+      "surface": "homepage",
+      "viewport": "mobile",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/mobile-gingerpeople-com.png",
+        "textPath": "artifacts/gingerpeople/pages/mobile-gingerpeople-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": true,
+        "hasBlog": false,
+        "hasPrivacy": true,
+        "collectionLinkCount": 0,
+        "productLinkCount": 7
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": true
+      },
+      "imageStats": {
+        "total": 19,
+        "missingAlt": 16,
+        "lazy": 16
+      }
+    }
+  ]
+}
+
+Automated technical checks:
+- SSL Certificate: Pass — HTTPS inspected at https://gingerpeople.com/.
+- HTTPS Redirect: Warn — HTTP probe returned 403.
+- Robots.txt: Pass — robots.txt loaded with HTTP 200.
+- Sitemap: Warn — sitemap.xml was not confirmed; HTTP 403.
+- Agent Permissions Manifest: Warn — No agent permission manifest confirmed for https://gingerpeople.com/; /agent-permissions.json HTTP 403; /agent.json HTTP 403.
+- Crawl Safety Policy: Pass — Guest-only public-page crawl; no checkout submission, form submission, account login, personal data entry, or anti-bot circumvention.
+- Critical Pages Loading: Pass — 6 representative surfaces loaded; 4 blocked or challenged.
+- Meta Tags & Social Previews: Pass — Homepage title and meta description captured: The Ginger People - Ginger and Turmeric Food and Beverages.
+- Structured Data: Pass — 1 JSON-LD blocks found on homepage capture.
+- Favicon: Pass — Favicon link detected in captured DOM.
+- Mobile-Friendly: Pass — Mobile viewport capture status 200.
+- Page Speed Mobile: Warn — No Lighthouse mobile speed run in this timeboxed harness.
+- Page Speed Desktop: Warn — No Lighthouse desktop speed run in this timeboxed harness.
+- Broken Links Sample: Warn — 4 broken/unreachable links found in 4 sampled homepage internal links.
+- Image Optimization Signals: Warn — 23 images detected; 20 missing alt; 19 lazy-loaded.
+- Cookie/Privacy: Pass — Privacy/cookie-like link found: https://gingerpeople.com/privacy-policy/
+- Checkout/Cart Reachable: Warn — /cart capture returned HTTP 403 and looked blocked/challenged.
+
+Now write the final audit report only. No preamble.

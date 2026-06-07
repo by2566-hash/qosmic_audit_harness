@@ -1,0 +1,18 @@
+{
+  "name": "qosmic-audit-harness",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "crawl": "node scripts/crawl.mjs",
+    "prompt": "node scripts/prompt.mjs",
+    "generate": "node scripts/generate.mjs",
+    "eval": "node scripts/eval.mjs",
+    "eval:all": "node scripts/eval_all.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {}
+}

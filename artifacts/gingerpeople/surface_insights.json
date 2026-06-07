@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "storeUrl": "https://gingerpeople.com/",
+  "generatedAt": "2026-06-07T06:48:37.882Z",
+  "summary": {
+    "pagesCaptured": 6,
+    "productPages": 2,
+    "blockedPages": 4,
+    "cartReachable": false,
+    "trustSignals": {
+      "freeShipping": false,
+      "emailCapture": true,
+      "bundleSignal": true,
+      "reviewSignal": false,
+      "subscriptionSignal": false
+    },
+    "navigation": {
+      "hasFaq": true,
+      "hasWhereToBuy": true,
+      "hasBlog": false,
+      "hasPrivacy": true,
+      "productLinks": 14,
+      "collectionLinks": 0
+    }
+  },
+  "pages": [
+    {
+      "url": "https://gingerpeople.com/",
+      "finalUrl": "https://gingerpeople.com/",
+      "surface": "homepage",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": true,
+        "hasBlog": false,
+        "hasPrivacy": true,
+        "collectionLinkCount": 0,
+        "productLinkCount": 7
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": true
+      },
+      "imageStats": {
+        "total": 23,
+        "missingAlt": 20,
+        "lazy": 19
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/cart",
+      "finalUrl": "https://gingerpeople.com/cart",
+      "surface": "cart",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-cart.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-cart.txt"
+      },
+      "product": null,
+      "cart": {
+        "reachable": false,
+        "checkoutSignal": false,
+        "emptyCartSignal": false
+      },
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/",
+      "finalUrl": "https://gingerpeople.com/products/ginger-soother-turmeric-gingerade/",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-ginger-soother-turmeric-gingerade.txt"
+      },
+      "product": {
+        "title": "Attention Required! | Cloudflare",
+        "hasPrice": false,
+        "hasAddToCart": false,
+        "soldOut": false,
+        "reviewSignal": false,
+        "subscriptionSignal": false,
+        "bundleSignal": false
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/products/gin-gins-original-ginger-chews/",
+      "finalUrl": "https://gingerpeople.com/products/gin-gins-original-ginger-chews/",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-products-gin-gins-original-ginger-chews.txt"
+      },
+      "product": {
+        "title": "Attention Required! | Cloudflare",
+        "hasPrice": false,
+        "hasAddToCart": false,
+        "soldOut": false,
+        "reviewSignal": false,
+        "subscriptionSignal": false,
+        "bundleSignal": false
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/faqs/",
+      "finalUrl": "https://gingerpeople.com/faqs/",
+      "surface": "content",
+      "viewport": "desktop",
+      "status": 403,
+      "blocked": true,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/desktop-gingerpeople-com-faqs.png",
+        "textPath": "artifacts/gingerpeople/pages/desktop-gingerpeople-com-faqs.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": false,
+        "hasWhereToBuy": false,
+        "hasBlog": false,
+        "hasPrivacy": false,
+        "collectionLinkCount": 0,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": true,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 0,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://gingerpeople.com/",
+      "finalUrl": "https://gingerpeople.com/",
+      "surface": "homepage",
+      "viewport": "mobile",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/gingerpeople/screenshots/mobile-gingerpeople-com.png",
+        "textPath": "artifacts/gingerpeople/pages/mobile-gingerpeople-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": true,
+        "hasBlog": false,
+        "hasPrivacy": true,
+        "collectionLinkCount": 0,
+        "productLinkCount": 7
+      },
+      "trustAndAov": {
+        "freeShipping": false,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": true
+      },
+      "imageStats": {
+        "total": 19,
+        "missingAlt": 16,
+        "lazy": 16
+      }
+    }
+  ]
+}

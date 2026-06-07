@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "storeUrl": "https://zenrojas.com/",
+  "generatedAt": "2026-06-07T06:49:30.244Z",
+  "summary": {
+    "pagesCaptured": 6,
+    "productPages": 2,
+    "blockedPages": 0,
+    "cartReachable": true,
+    "trustSignals": {
+      "freeShipping": true,
+      "emailCapture": true,
+      "bundleSignal": true,
+      "reviewSignal": true,
+      "subscriptionSignal": true
+    },
+    "navigation": {
+      "hasFaq": true,
+      "hasWhereToBuy": false,
+      "hasBlog": true,
+      "hasPrivacy": true,
+      "productLinks": 40,
+      "collectionLinks": 21
+    }
+  },
+  "pages": [
+    {
+      "url": "https://zenrojas.com/",
+      "finalUrl": "https://zenrojas.com/",
+      "surface": "homepage",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/desktop-zenrojas-com.png",
+        "textPath": "artifacts/zenrojas/pages/desktop-zenrojas-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 4,
+        "productLinkCount": 10
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": true,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 13,
+        "missingAlt": 7,
+        "lazy": 7
+      }
+    },
+    {
+      "url": "https://zenrojas.com/cart",
+      "finalUrl": "https://zenrojas.com/cart",
+      "surface": "cart",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/desktop-zenrojas-com-cart.png",
+        "textPath": "artifacts/zenrojas/pages/desktop-zenrojas-com-cart.txt"
+      },
+      "product": null,
+      "cart": {
+        "reachable": true,
+        "checkoutSignal": false,
+        "emptyCartSignal": true
+      },
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 4,
+        "productLinkCount": 0
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": true,
+        "discountSignal": true,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 3,
+        "missingAlt": 1,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://zenrojas.com/products/organicsleeptea",
+      "finalUrl": "https://zenrojas.com/products/organicsleeptea",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/desktop-zenrojas-com-products-organicsleeptea.png",
+        "textPath": "artifacts/zenrojas/pages/desktop-zenrojas-com-products-organicsleeptea.txt"
+      },
+      "product": {
+        "title": "Organic Sleep Tea – Zen Rojas",
+        "hasPrice": true,
+        "hasAddToCart": false,
+        "soldOut": true,
+        "reviewSignal": false,
+        "subscriptionSignal": true,
+        "bundleSignal": false
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 3,
+        "productLinkCount": 6
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": true,
+        "discountSignal": true,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 10,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://zenrojas.com/products/bodyguardtea",
+      "finalUrl": "https://zenrojas.com/products/bodyguardtea",
+      "surface": "product",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/desktop-zenrojas-com-products-bodyguardtea.png",
+        "textPath": "artifacts/zenrojas/pages/desktop-zenrojas-com-products-bodyguardtea.txt"
+      },
+      "product": {
+        "title": "Bodyguard Organic Tea – Zen Rojas",
+        "hasPrice": true,
+        "hasAddToCart": false,
+        "soldOut": false,
+        "reviewSignal": true,
+        "subscriptionSignal": false,
+        "bundleSignal": true
+      },
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 3,
+        "productLinkCount": 6
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": false,
+        "discountSignal": true,
+        "quizSignal": true,
+        "rewardsSignal": false,
+        "bundleSignal": true
+      },
+      "imageStats": {
+        "total": 10,
+        "missingAlt": 0,
+        "lazy": 0
+      }
+    },
+    {
+      "url": "https://zenrojas.com/collections/teas",
+      "finalUrl": "https://zenrojas.com/collections/teas",
+      "surface": "collection",
+      "viewport": "desktop",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/desktop-zenrojas-com-collections-teas.png",
+        "textPath": "artifacts/zenrojas/pages/desktop-zenrojas-com-collections-teas.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 3,
+        "productLinkCount": 8
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": true,
+        "discountSignal": true,
+        "quizSignal": false,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 9,
+        "missingAlt": 2,
+        "lazy": 8
+      }
+    },
+    {
+      "url": "https://zenrojas.com/",
+      "finalUrl": "https://zenrojas.com/",
+      "surface": "homepage",
+      "viewport": "mobile",
+      "status": 200,
+      "blocked": false,
+      "evidence": {
+        "screenshotPath": "artifacts/zenrojas/screenshots/mobile-zenrojas-com.png",
+        "textPath": "artifacts/zenrojas/pages/mobile-zenrojas-com.txt"
+      },
+      "product": null,
+      "cart": null,
+      "navigation": {
+        "hasFaq": true,
+        "hasWhereToBuy": false,
+        "hasBlog": true,
+        "hasPrivacy": true,
+        "collectionLinkCount": 4,
+        "productLinkCount": 10
+      },
+      "trustAndAov": {
+        "freeShipping": true,
+        "emailCapture": false,
+        "discountSignal": false,
+        "quizSignal": true,
+        "rewardsSignal": false,
+        "bundleSignal": false
+      },
+      "imageStats": {
+        "total": 12,
+        "missingAlt": 6,
+        "lazy": 7
+      }
+    }
+  ]
+}

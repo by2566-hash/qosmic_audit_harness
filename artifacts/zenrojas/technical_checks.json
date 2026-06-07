@@ -1,0 +1,87 @@
+[
+  {
+    "check": "SSL Certificate",
+    "status": "Pass",
+    "detail": "HTTPS inspected at https://zenrojas.com/."
+  },
+  {
+    "check": "HTTPS Redirect",
+    "status": "Pass",
+    "detail": "HTTP probe returned 301 -> https://zenrojas.com/."
+  },
+  {
+    "check": "Robots.txt",
+    "status": "Pass",
+    "detail": "robots.txt loaded with HTTP 200."
+  },
+  {
+    "check": "Sitemap",
+    "status": "Pass",
+    "detail": "sitemap.xml loaded with HTTP 200."
+  },
+  {
+    "check": "Agent Permissions Manifest",
+    "status": "Warn",
+    "detail": "No agent permission manifest confirmed for https://zenrojas.com/; /agent-permissions.json HTTP 404; /agent.json HTTP 404."
+  },
+  {
+    "check": "Crawl Safety Policy",
+    "status": "Pass",
+    "detail": "Guest-only public-page crawl; no checkout submission, form submission, account login, personal data entry, or anti-bot circumvention."
+  },
+  {
+    "check": "Critical Pages Loading",
+    "status": "Pass",
+    "detail": "6 representative surfaces loaded; 0 blocked or challenged."
+  },
+  {
+    "check": "Meta Tags & Social Previews",
+    "status": "Pass",
+    "detail": "Homepage title and meta description captured: Home Page – Zen Rojas."
+  },
+  {
+    "check": "Structured Data",
+    "status": "Warn",
+    "detail": "0 JSON-LD blocks found on homepage capture."
+  },
+  {
+    "check": "Favicon",
+    "status": "Warn",
+    "detail": "No favicon link detected in captured DOM."
+  },
+  {
+    "check": "Mobile-Friendly",
+    "status": "Pass",
+    "detail": "Mobile viewport capture status 200."
+  },
+  {
+    "check": "Page Speed Mobile",
+    "status": "Warn",
+    "detail": "No Lighthouse mobile speed run in this timeboxed harness."
+  },
+  {
+    "check": "Page Speed Desktop",
+    "status": "Warn",
+    "detail": "No Lighthouse desktop speed run in this timeboxed harness."
+  },
+  {
+    "check": "Broken Links Sample",
+    "status": "Pass",
+    "detail": "0 broken/unreachable links found in 4 sampled homepage internal links."
+  },
+  {
+    "check": "Image Optimization Signals",
+    "status": "Warn",
+    "detail": "13 images detected; 7 missing alt; 7 lazy-loaded."
+  },
+  {
+    "check": "Cookie/Privacy",
+    "status": "Pass",
+    "detail": "Privacy/cookie-like link found: https://zenrojas.com/pages/privacypolicy"
+  },
+  {
+    "check": "Checkout/Cart Reachable",
+    "status": "Pass",
+    "detail": "/cart capture returned HTTP 200."
+  }
+]
